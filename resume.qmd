@@ -1,0 +1,181 @@
+
+::: {.resume-hero}
+<div class="intro-tag">RESUME</div>
+
+# Professional Experience & Qualifications
+
+<div class="about-main-role">MBA Student | Software Engineer | Business & Technology Enthusiast</div>
+
+<div class="about-lead-text">
+This page highlights my education, professional experience, technical strengths, and career focus. It presents a concise overview of the skills and experiences I bring to business and technology-oriented roles.
+</div>
+
+::: {.about-action-row}
+
+<a href="Heeral Canadian Resume.pdf" download class="download-btn">⬇ Download Resume</a>
+
+[Connect on LinkedIn](https://www.linkedin.com/in/heeral-gupta-500b02165){.linkedin-btn}
+
+:::
+:::
+
+---
+
+::: {.resume-grid}
+
+::: {.resume-main}
+
+::: {.fancy-card}
+<div class="card-icon">💼</div>
+
+## Professional Summary
+
+I am an MBA student in Vancouver with a background in software engineering and web development. Over the past four years, I have worked across technology services and e-commerce environments, contributing to website improvements, dashboard creation, debugging, frontend development, and client-focused problem solving.
+
+My experience has strengthened my interest in business analysis, digital transformation, and technology-enabled innovation.
+
+:::
+
+---
+
+::: {.timeline-card}
+
+## Experience
+
+### Senior Software Engineer  
+**Datascient Corporation Limited, Jaipur, India**  
+*January 2022 – August 2023*
+
+- Built a custom client dashboard that helped reduce support tickets and improved issue visibility.
+- Worked on debugging, maintenance, and improving code quality across applications.
+- Collaborated with UI/UX teams to improve websites and user experience.
+- Presented findings and updates to decision-makers in a clear and structured way.
+
+### Software Engineer  
+**DealShare Unicorn E-commerce Startup, Bangalore, India**  
+*July 2020 – November 2021*
+
+- Expanded features and refined code to improve platform performance and usability.
+- Improved user engagement by contributing to web application enhancements.
+- Converted UI/UX wireframes into frontend components using HTML and CSS.
+- Built frontend solutions using Angular and TypeScript in a fast-paced e-commerce environment.
+
+:::
+
+---
+
+::: {.timeline-card}
+
+## Education
+
+### Master of Business Administration  
+**University Canada West, Vancouver, BC**  
+*2024 – 2026*
+
+### Bachelor of Technology in Computer Science  
+**Rajasthan Technical University, India**  
+*2015 – 2019*
+
+:::
+
+:::
+
+---
+
+::: {.resume-side}
+
+::: {.fancy-card}
+<div class="card-icon">🛠️</div>
+
+## Core Skills
+
+### Technical
+- JavaScript
+- HTML
+- CSS
+- TypeScript
+- SQL
+- Angular
+- Apex Programming
+- Visualforce
+- C
+- C++
+- Core Java
+
+### Tools
+- JIRA
+- Git
+- Bitbucket
+- Agile workflows
+
+:::
+
+---
+
+::: {.fancy-card}
+<div class="card-icon">🌟</div>
+
+## Strengths
+
+- Business Analysis
+- Problem Solving
+- Communication
+- Team Collaboration
+- Adaptability
+- User-Focused Thinking
+- Cross-functional Coordination
+
+:::
+
+---
+
+::: {.fancy-card}
+<div class="card-icon">🏆</div>
+
+## Achievements
+
+- Delivered responsive and accessibility-friendly websites
+- Improved website performance beyond industry averages
+- Cleared TCS CodeVita Round 1
+- Awarded rank in Math Whiz contest
+
+:::
+
+---
+
+::: {.fancy-card}
+<div class="card-icon">📜</div>
+
+## Certification
+
+- Salesforce Developer Certificate – Technoglobe (2020)
+
+:::
+
+:::
+
+:::
+
+---
+
+::: {.connect-banner}
+
+::: {.connect-text}
+
+<span class="section-chip">CAREER FOCUS</span>
+
+## What I am building toward
+
+I am interested in opportunities that combine technology, problem solving, and business impact, especially in business analysis, digital strategy, and technology-driven transformation roles.
+
+:::
+
+::: {.connect-actions}
+
+<a class="linkedin-btn" href="https://www.linkedin.com/in/heeral-gupta-500b02165" target="_blank">Connect on LinkedIn</a>
+
+<a class="social-pill" href="mailto:heeralg97@gmail.com">Email Me</a>
+
+:::
+
+:::

@@ -1,0 +1,52 @@
+
+
+::: {.contact-hero}
+<span class="section-chip">CONTACT</span>
+
+# Let’s Connect
+
+<div class="about-lead-text">
+I am pleased to connect regarding professional opportunities, collaborative work, and academic networking. Whether you would like to discuss technology, business analysis, or future opportunities, I would be happy to hear from you.
+</div>
+
+::: {.connect-actions}
+<a class="linkedin-btn" href="https://www.linkedin.com/in/heeral-gupta-500b02165" target="_blank">Connect on LinkedIn</a>
+<a class="social-pill" href="mailto:heeralg97@gmail.com">Email Me</a>
+:::
+:::
+
+---
+
+::: {.contact-grid}
+
+::: {.fancy-card}
+<div class="card-icon">👤</div>
+
+## Contact Details
+
+- **Name:** Heeral Gupta  
+- **Location:** Vancouver, BC  
+- **Email:** [heeralg97@gmail.com](mailto:heeralg97@gmail.com)
+:::
+
+
+
+:::
+
+---
+
+::: {.story-card}
+<span class="section-chip">OPEN TO</span>
+
+## Professional conversations and opportunities
+
+I am interested in connecting with professionals, recruiters, classmates, and collaborators in areas such as:
+
+- Business Analysis  
+- Technology Consulting  
+- Digital Strategy  
+- Product and Process Improvement  
+- Software and platform-focused roles  
+
+If you would like to discuss opportunities or collaboration, please feel free to reach out through LinkedIn or email.
+:::

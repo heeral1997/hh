@@ -1,0 +1,107 @@
+
+
+::: {.projects-hero}
+<span class="section-chip">PROJECTS</span>
+
+# Projects & Case Studies
+
+<div class="about-lead-text">
+This page highlights selected professional projects that demonstrate my experience in software development, cross-functional collaboration, and solving business problems through technology.
+</div>
+:::
+
+::: {.project-card}
+<div class="project-header">
+<div>
+## Client Dashboard Development
+<div class="project-tags">
+<span class="project-tag">Dashboard</span>
+<span class="project-tag">Client Support</span>
+<span class="project-tag">Problem Solving</span>
+</div>
+</div>
+<div class="project-icon">📊</div>
+</div>
+
+::: {.project-section}
+**Context**  
+During my time at Datascient Corporation Limited, I helped create a custom client dashboard for an API-based product to improve the customer support experience.
+:::
+
+::: {.project-section}
+**My Contribution**
+
+- Participated in the design and implementation process.
+- Helped resolve client issues through debugging and maintenance.
+- Contributed to a more efficient workflow for support-related communication.
+:::
+
+::: {.project-outcome}
+**Outcome**  
+Reduced support tickets and improved the client support experience.
+:::
+:::
+
+::: {.project-card}
+<div class="project-header">
+<div>
+## Website Improvement and UI Collaboration
+<div class="project-tags">
+<span class="project-tag">UI/UX</span>
+<span class="project-tag">Frontend</span>
+<span class="project-tag">Accessibility</span>
+</div>
+</div>
+<div class="project-icon">🎨</div>
+</div>
+
+::: {.project-section}
+**Context**  
+I worked closely with UI/UX teams to improve websites and application interfaces, with a focus on usability, consistency, and responsive design.
+:::
+
+::: {.project-section}
+**My Contribution**
+
+- Transformed wireframes into high-quality front-end development work.
+- Improved website usability through interface enhancements and design consistency.
+- Supported responsive design and accessibility practices across projects.
+:::
+
+::: {.project-outcome}
+**Outcome**  
+Improved usability, smoother operations, and a better experience for users.
+:::
+:::
+
+::: {.project-card}
+<div class="project-header">
+<div>
+## E-commerce Feature Enhancement
+<div class="project-tags">
+<span class="project-tag">E-commerce</span>
+<span class="project-tag">Angular</span>
+<span class="project-tag">TypeScript</span>
+</div>
+</div>
+<div class="project-icon">🛒</div>
+</div>
+
+::: {.project-section}
+**Context**  
+During my tenure at DealShare, I worked in a fast-moving e-commerce environment where continuous improvement of digital products was essential.
+:::
+
+::: {.project-section}
+**My Contribution**
+
+- Helped create new functionalities and improve existing software features.
+- Developed reusable front-end components using HTML and CSS.
+- Used Angular and TypeScript to support front-end design and application improvements.
+:::
+
+::: {.project-outcome}
+**Outcome**  
+Contributed to more efficient processes and stronger user engagement on the platform.
+:::
+:::

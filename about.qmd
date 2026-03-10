@@ -1,0 +1,126 @@
+
+
+::: {.about-showcase}
+
+::: {.about-hero-card}
+
+::: {.about-photo-column}
+
+<div class="profile-photo-container">
+<img src="images/profile.jpg" alt="Heeral Gupta" class="profile-photo-custom">
+</div>
+
+
+::: {.about-action-row}
+
+<a class="secondary-btn" href="resume.qmd">View Resume</a>
+
+<a class="secondary-btn" href="projects.qmd">See Projects</a>
+
+:::
+
+:::
+
+
+::: {.about-content-column}
+
+<span class="intro-tag">ABOUT ME</span>
+
+# Heeral Gupta
+
+<div class="about-main-role">MBA Student | Software Engineer | Business & Technology Enthusiast</div>
+
+<div class="about-lead-text">
+I am currently pursuing a <strong>Master of Business Administration</strong> at <strong>University Canada West</strong> in Vancouver, BC. My background in software engineering and web development allows me to combine technical thinking with business problem-solving to create practical, user-focused solutions.
+</div>
+
+<div class="about-lead-text">
+My professional journey across technology services and e-commerce has strengthened my interest in <strong>business analysis</strong>, <strong>digital transformation</strong>, and <strong>technology-enabled innovation</strong>.
+</div>
+
+::: {.highlight-box}
+I enjoy solving real business problems using technology, collaboration, and continuous learning.
+:::
+
+::: {.mini-stats-grid}
+
+::: {.mini-stat-card}
+<div class="mini-stat-number">4+</div>
+<div class="mini-stat-label">Years of Experience</div>
+:::
+
+::: {.mini-stat-card}
+<div class="mini-stat-number">MBA</div>
+<div class="mini-stat-label">UCW 2024–2026</div>
+:::
+
+::: {.mini-stat-card}
+<div class="mini-stat-number">BC</div>
+<div class="mini-stat-label">Based in Vancouver</div>
+:::
+
+:::
+
+::: {.skills-pill-row}
+<span class="skill-pill">MBA</span>
+<span class="skill-pill">Software Engineering</span>
+<span class="skill-pill">Business Analysis</span>
+<span class="skill-pill">Digital Solutions</span>
+<span class="skill-pill">Problem Solving</span>
+:::
+
+::: {.about-action-row}
+<a class="linkedin-btn" href="https://www.linkedin.com/in/heeral-gupta-500b02165" target="_blank">Connect on LinkedIn</a>
+<a class="secondary-btn" href="contact.qmd">Contact Page</a>
+:::
+
+:::
+:::
+
+---
+
+::: {.about-info-grid}
+
+::: {.fancy-card}
+<div class="card-icon">🎓</div>
+
+## Education
+
+**Master of Business Administration**  
+University Canada West, Vancouver, BC  
+2024–2026
+
+**Bachelor of Technology in Computer Science**  
+Rajasthan Technical University, India  
+2015–2019
+:::
+
+::: {.fancy-card}
+<div class="card-icon">🚀</div>
+
+## Career Interests
+
+- Business Analysis
+- Technology Consulting
+- Digital Strategy
+- Product and Process Improvement
+- Web Platforms and Digital Systems
+:::
+
+:::
+
+---
+
+::: {.story-card}
+<span class="section-chip">MY BACKGROUND</span>
+
+## Technology experience with a business mindset
+
+My professional background includes software engineering roles in both technology services and e-commerce companies. Over the past four years, I have worked on website improvements, debugging, client problem-solving, dashboard development, and frontend development.
+
+These experiences helped me build strong technical execution skills while also understanding the importance of communication, teamwork, and user experience. My MBA is helping me expand these skills toward strategic thinking, business analysis, and leadership.
+:::
+
+---
+
+:::
